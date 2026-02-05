@@ -1,0 +1,1 @@
+# Frihet-properties
